@@ -1,0 +1,7 @@
+{
+  "name": "personal-portfolio",
+  "compatibility_date": "2025-09-25",
+  "assets": {
+    "directory": "./out"
+  }
+}

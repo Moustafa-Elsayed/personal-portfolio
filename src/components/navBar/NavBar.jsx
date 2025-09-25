@@ -53,7 +53,6 @@ const NavBar = () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
-
   return (
     <nav className="fixed top-0 right-0 left-0 z-40 bg-[#dedede] dark:bg-black bg-opacity-100 ">
       <div className="flex flex-wrap items-center justify-between p-2 mx-auto px-6">

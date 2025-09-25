@@ -24,6 +24,7 @@ const NavLinks = ({ navLinks, activeSection }) => {
           </li>
         );
       })}
+
       <li className="border-l border-gray-500  dark:border-yellow-400">
         <Link
           href="https://drive.google.com/file/d/17jSDRzsj56d6hBEx4_o9Y2VRwCmb4Pip/view?usp=sharing"
