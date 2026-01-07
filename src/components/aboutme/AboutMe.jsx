@@ -9,10 +9,12 @@ const TAB_DATA = [
     id: "skills",
     content: (
       <ul className="list-disc pl-2 dark:text-white text-black">
-        <li>JavaScript</li>
-        <li>ReactJs</li>
-        <li>NextJs</li>
+        <li>JavaScript (ES6+)</li>
+        <li>TypeScript</li>
+        <li>React.js</li>
+        <li>Next.js</li>
         <li>React Native</li>
+        <li>Redux / Redux Toolkit</li>
       </ul>
     ),
   },
@@ -21,20 +23,10 @@ const TAB_DATA = [
     id: "tools",
     content: (
       <ul className="list-disc pl-2 dark:text-white text-black">
-        <li>Tailwind</li>
+        <li>Tailwind CSS</li>
         <li>Bootstrap</li>
-        <li>Materuil ui</li>
+        <li>Material UI</li>
         <li>Sass</li>
-      </ul>
-    ),
-  },
-  {
-    title: "Certifications",
-    id: "certifications",
-    content: (
-      <ul className="list-disc pl-2 dark:text-white text-black">
-        <li>AWS Cloud Practitioner</li>
-        <li>Google Professional Cloud Developer</li>
       </ul>
     ),
   },
@@ -66,14 +58,17 @@ const AboutMe = () => {
             About Me
           </h2>
           <p className="text-base lg:text-xl text-black dark:text-[#ADB7BE] ">
-            I am a <span className="text-blue-500">Frontend web</span> and{" "}
-            <span className="text-blue-500">Mobile App</span> developer with a
-            passion for creating interactive and responsive web applications. I
-            have experience working with JavaScript, ReactJs,NextJs,React
-            Native, Redux, HTML, CSS, and Git. I am a quick learner and I am
-            always looking to expand my knowledge and skill set. I am a team
-            player and I am excited to work with others to create amazing
-            applications.
+            I am a <span className="text-blue-500">Frontend Developer</span> and{" "}
+            <span className="text-blue-500">Mobile App Developer</span> with a
+            passion for creating interactive, responsive, and user-centric
+            applications. With 4+ years of experience, I specialize in building
+            modern web applications using{" "}
+            <strong>React, Next.js, TypeScript, and React Native</strong>. I
+            have successfully delivered multiple e-commerce platforms, admin
+            dashboards, and mobile applications. I'm proficient in state
+            management (Redux), styling frameworks (Tailwind CSS, Material UI),
+            and modern development practices. I'm a quick learner, team player,
+            and always eager to tackle new challenges.
           </p>
           <div className="flex flex-row justify-start mt-8">
             <TabButton

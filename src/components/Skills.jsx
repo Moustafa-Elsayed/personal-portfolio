@@ -13,8 +13,8 @@ const data = [
         }}
       />
     ),
-    title: "Frontend Developing",
-    desc: "Making Front End of The Web and Use The Lastest Features OF FrameWorks and Predecessor .",
+    title: "Frontend Development",
+    desc: "Building modern, responsive web applications using the latest features of React, Next.js, and TypeScript with best practices.",
   },
   {
     icon: (
@@ -24,8 +24,8 @@ const data = [
         }}
       />
     ),
-    title: "Mobile App Developer",
-    desc: "Designing , Developing Mobile Apps With Cross Platform Framework For Android , IOS .",
+    title: "Mobile App Development",
+    desc: "Developing cross-platform mobile applications with React Native for both Android and iOS platforms.",
   },
   {
     icon: (
@@ -36,7 +36,7 @@ const data = [
       />
     ),
     title: "UX/UI Design",
-    desc: "Designing The Web Looking Of Colors, Themes and Fonts With Multi Programms Like Figma , AdobeXD .",
+    desc: "Creating intuitive user interfaces with modern design principles using Figma and Adobe XD, focusing on user experience.",
   },
   {
     icon: (
@@ -46,8 +46,8 @@ const data = [
         }}
       />
     ),
-    title: "SEO Optimize",
-    desc: "Making Sure That The Design Works Perfectly,Loading Speed and Testing For Errors .",
+    title: "Performance & SEO",
+    desc: "Optimizing applications for speed, performance, and search engine visibility with modern tools and techniques.",
   },
   {
     icon: (
@@ -57,8 +57,8 @@ const data = [
         }}
       />
     ),
-    title: "Developing My Skill",
-    desc: "Making Sure That The Design Works Perfectly,Loading Speed and Testing For Errors .",
+    title: "Continuous Learning",
+    desc: "Staying current with the latest frontend technologies, frameworks, and industry best practices through continuous learning.",
   },
 ];
 const Skills = () => {
@@ -77,7 +77,9 @@ const Skills = () => {
               key={item.id}
               className="bg-[#dedede] dark:bg-white p-8 w-full h-full rounded-lg"
             >
-              <div className="bg-white dark:bg-[#dedede] rounded-md w-fit p-2">{item.icon}</div>
+              <div className="bg-white dark:bg-[#dedede] rounded-md w-fit p-2">
+                {item.icon}
+              </div>
               <div className="text-black font-bold pt-3 pb-3 text-base md:text-xl">
                 {item.title}
               </div>

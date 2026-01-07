@@ -7,9 +7,9 @@ import { motion, useInView } from "framer-motion";
 const projectsData = [
   {
     id: 4,
-    title: "Amazon clone",
+    title: "Amazon Clone",
     description:
-      "Amazon clone Built With: Next JS ,Typescript , Tailwind ,Redux Toolkit ,stripe and Redux persists",
+      "Full-featured e-commerce platform built with Next.js, TypeScript, Tailwind CSS, Redux Toolkit, Stripe payment integration, and Redux Persist for state management.",
     image: "/images/amazon.png" || "",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/Moustafa-Elsayed/amazon-clone",
@@ -18,8 +18,9 @@ const projectsData = [
   },
   {
     id: 8,
-    title: "AdminDashboard Website",
-    description: "React/Material Ui/ React Router Dom/ ",
+    title: "Admin Dashboard",
+    description:
+      "Comprehensive admin dashboard built with React, Material UI, and React Router DOM featuring data visualization and management tools.",
     image: "/images/6.png",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/Moustafa-Elsayed/AdminDashboard",
@@ -27,9 +28,9 @@ const projectsData = [
   },
   {
     id: 6,
-    title: "online-course platform",
+    title: "Online Course Platform",
     description:
-      "Mern Stack Project Build With:Next JS /Redux Toolkit/Material Ui /Express JS /Mango DB ",
+      "Full-stack MERN application built with Next.js, Redux Toolkit, Material UI, Express.js, and MongoDB for online learning management.",
     image: "/images/image8.png",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/Moustafa-Elsayed/onlinecourse",
@@ -37,8 +38,9 @@ const projectsData = [
   },
   {
     id: 9,
-    title: "Movies Application",
-    description: "movies streaming App by React Native cli and TMDB APi ",
+    title: "Movies Streaming App",
+    description:
+      "Mobile streaming application built with React Native CLI and TMDB API, featuring movie browsing, search, and detailed information.",
     image: "/images/moviestime.png" || "",
     tag: ["All", "Mobile"],
     gitUrl: "https://github.com/Moustafa-Elsayed/MoviesTime",
@@ -48,7 +50,7 @@ const projectsData = [
     id: 1,
     title: "Onix Website",
     description:
-      " React/Mui/React Router Dom/Framer motion /Aos animation/Formik/Yup validation ",
+      "Modern responsive website built with React, Material UI, React Router DOM, Framer Motion animations, and Formik/Yup form validation.",
     image: "/images/1.png",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/Moustafa-Elsayed/onix",
@@ -56,9 +58,9 @@ const projectsData = [
   },
   {
     id: 2,
-    title: "Kasper E-commerce Website",
+    title: "Kasper E-commerce",
     description:
-      "Mui/React Router Dom/Framer motion /Aos animation/Formik/Yup validation/Redux/i18n",
+      "Multi-language e-commerce platform with Material UI, React Router DOM, Framer Motion, Redux state management, and i18n internationalization.",
     image: "/images/2.png",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/Moustafa-Elsayed/kasper",
@@ -66,8 +68,9 @@ const projectsData = [
   },
   {
     id: 3,
-    title: "NFT-marketPlace Application",
-    description: "NFT-marketPlace APP (React Native Expo)  ",
+    title: "NFT Marketplace App",
+    description:
+      "Mobile NFT marketplace application built with React Native Expo, featuring NFT browsing, filtering, and detailed views.",
     image: "/images/nft.png",
     tag: ["All", "Mobile"],
     gitUrl: "https://github.com/Moustafa-Elsayed/NFT-marketPlace",
@@ -75,9 +78,9 @@ const projectsData = [
   },
   {
     id: 5,
-    title: "MarketEase Website",
+    title: "MarketEase E-commerce",
     description:
-      "e-commerce project:react js/ redux toolkit/mui/rtk/framer motion/aos animation",
+      "E-commerce platform built with React, Redux Toolkit, Material UI, RTK Query, Framer Motion, and AOS animations for smooth user experience.",
     image: "" || "/images/no.jpg",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/Moustafa-Elsayed/MarketEase",
@@ -86,7 +89,8 @@ const projectsData = [
   {
     id: 10,
     title: "Weather App",
-    description: "Weather App(react native cli) with weather Api",
+    description:
+      "Mobile weather application built with React Native CLI and Weather API, providing real-time weather data and forecasts.",
     image: "/images/weather.png",
     tag: ["All", "Mobile"],
     gitUrl: "https://github.com/Moustafa-Elsayed/Weather",
@@ -94,9 +98,9 @@ const projectsData = [
   },
   {
     id: 7,
-    title: "Eflyer Website",
+    title: "Eflyer E-commerce",
     description:
-      "Eflyer E-commerce  Website: React js/Redux toolkit/Mui/React React Dom/",
+      "E-commerce shopping platform built with React, Redux Toolkit, Material UI, and React Router DOM for seamless shopping experience.",
     image: "/images/eflyer.png",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/Moustafa-Elsayed/eflyer",
@@ -104,9 +108,9 @@ const projectsData = [
   },
   {
     id: 11,
-    title: "Facebook-app clone",
+    title: "Facebook Clone App",
     description:
-      "Facebook clone Built With: React Native cli ,vector icons,stripe and react-navigation ",
+      "Social media application built with React Native CLI, featuring vector icons, Stripe integration, and React Navigation for smooth user flows.",
     image: "/images/fc.png",
     tag: ["All", "Mobile"],
     gitUrl: "https://github.com/Moustafa-Elsayed/FaceBookClone",
