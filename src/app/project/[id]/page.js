@@ -40,12 +40,7 @@ export default function Project({params}){
       <ul className="pm-list">{p.points.map(x=><li key={x}>{x}</li>)}</ul>
       {p.note&&<p className="pm-note">{p.note}</p>}
     </article>
-    {p.art==='booking'&&<article className="pm-tile pm-metatile pm-enter pm-wide">
-      <small>REQUEST REVIEW</small>
-      <p>Review dialog: the request is saved on the device only.</p>
-      <div className="pm-shot pm-shot-tall"><img src="/photos/camera-save.png" alt="عدسة request review dialog on mobile" loading="lazy"/></div>
-    </article>}
-    <div className="pm-detailnote">{p.art==='booking'?'Screenshots are from the built page. Other covers are illustrative, not screenshots.':'Covers are illustrative, not screenshots.'}</div>
+    <div className="pm-detailnote">Covers are illustrative, not screenshots.</div>
     <Link className="pm-next" href={'/project/'+next}><span>Next: {projects[next].name}</span><span>↗</span></Link>
   </div>;
 }
