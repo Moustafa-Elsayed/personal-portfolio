@@ -14,6 +14,5 @@ export function Art({k}){
 }
 
 export function Cover({p}){
-  if(p.art==='booking')return <div className="pm-shot"><img src="/photos/camera-catalog.png" alt="عدسة catalog with one item in the cart" loading="lazy"/></div>;
   return <Art k={p.art}/>;
-}
+    }
