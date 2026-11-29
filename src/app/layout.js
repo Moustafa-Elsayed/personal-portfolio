@@ -1,23 +1,16 @@
-import { Poppins } from "next/font/google"; // Change import to Poppins
-import "./globals.css";
-import Provider from "../components/provider.jsx";
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
-}); // Change variable name to poppins
+import './globals.css';
+import {Shell} from '../components/portfolio/shell';
 
 export const metadata = {
-  title: "Moustafa El-Sayed | Frontend Developer | React & Next.js Expert",
-  description:
-    "Frontend Developer with 4+ years of experience building modern web applications with React, Next.js, TypeScript, and React Native. Specializing in responsive design and user-centric interfaces.",
+  title: 'Mostafa Elsayed - Frontend Developer',
+  description: 'Personal portfolio of Mostafa Elsayed, Frontend Developer building ERP, B2B and e-commerce interfaces with React, Next.js and TypeScript.',
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({children}){
   return (
-    <html lang="en" suppressContentEditableWarning>
-      <body className={poppins.className}>
-        <Provider>{children}</Provider>
+    <html lang="en">
+      <body>
+        <Shell>{children}</Shell>
       </body>
     </html>
   );
