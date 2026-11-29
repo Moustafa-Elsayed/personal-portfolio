@@ -1,34 +1,20 @@
 {
   "name": "personal-portfolio",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-     "deploy": "npx @cloudflare/next-on-pages"
+    "lint": "next lint"
   },
   "dependencies": {
-    "@emotion/react": "^11.11.3",
-    "@emotion/styled": "^11.11.0",
-    "@heroicons/react": "^2.1.1",
-    "@mui/icons-material": "^5.15.9",
-    "framer-motion": "^11.0.3",
-    "lucide-react": "^0.519.0",
     "next": "14.1.0",
-    "next-themes": "^0.2.1",
     "react": "^18",
-    "react-animated-numbers": "^0.18.0",
-    "react-dom": "^18",
-    "react-type-animation": "^3.2.0",
-    "resend": "^3.1.0"
+    "react-dom": "^18"
   },
   "devDependencies": {
-    "autoprefixer": "^10.0.1",
     "eslint": "^8",
-    "eslint-config-next": "14.1.0",
-    "postcss": "^8",
-    "tailwindcss": "^3.3.0"
+    "eslint-config-next": "14.1.0"
   }
 }
