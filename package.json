@@ -1,9 +1,10 @@
 {
   "name": "personal-portfolio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/decode-images.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
